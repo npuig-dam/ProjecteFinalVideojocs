@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Starter Assets\\TutorialInfo\\Exit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Starter Assets\\TutorialInfo\\Exit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78715A97-C8CB-7403-7F90-795F8F963B97}|Assembly-CSharp.csproj|C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\assets\\imports\\standard assets\\crossplatforminput\\scripts\\platformspecific\\standaloneinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78715A97-C8CB-7403-7F90-795F8F963B97}|Assembly-CSharp.csproj|solutionrelative:assets\\imports\\standard assets\\crossplatforminput\\scripts\\platformspecific\\standaloneinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78715A97-C8CB-7403-7F90-795F8F963B97}|Assembly-CSharp.csproj|C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\assets\\imports\\standard assets\\characters\\firstpersoncharacter\\scripts\\firstpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78715A97-C8CB-7403-7F90-795F8F963B97}|Assembly-CSharp.csproj|solutionrelative:assets\\imports\\standard assets\\characters\\firstpersoncharacter\\scripts\\firstpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DE714C2-6AC5-A1A0-2C46-EF366E3963AB}|URPWizard.csproj|C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\assets\\starter assets\\editor\\urpwizard\\urpwizard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DE714C2-6AC5-A1A0-2C46-EF366E3963AB}|URPWizard.csproj|solutionrelative:assets\\starter assets\\editor\\urpwizard\\urpwizard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Imports\\Standard Assets\\Characters\\RayCastShootComplete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Imports\\Standard Assets\\Characters\\RayCastShootComplete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Exit.cs",
+              "DocumentMoniker": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Starter Assets\\TutorialInfo\\Exit.cs",
+              "RelativeDocumentMoniker": "Assets\\Starter Assets\\TutorialInfo\\Exit.cs",
+              "ToolTip": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Starter Assets\\TutorialInfo\\Exit.cs",
+              "RelativeToolTip": "Assets\\Starter Assets\\TutorialInfo\\Exit.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T15:13:53.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StandaloneInput.cs",
+              "DocumentMoniker": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Imports\\Standard Assets\\CrossPlatformInput\\Scripts\\PlatformSpecific\\StandaloneInput.cs",
+              "RelativeDocumentMoniker": "Assets\\Imports\\Standard Assets\\CrossPlatformInput\\Scripts\\PlatformSpecific\\StandaloneInput.cs",
+              "ToolTip": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Imports\\Standard Assets\\CrossPlatformInput\\Scripts\\PlatformSpecific\\StandaloneInput.cs",
+              "RelativeToolTip": "Assets\\Imports\\Standard Assets\\CrossPlatformInput\\Scripts\\PlatformSpecific\\StandaloneInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:56:11.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "URPWizard.cs",
+              "DocumentMoniker": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Starter Assets\\Editor\\URPWizard\\URPWizard.cs",
+              "RelativeDocumentMoniker": "Assets\\Starter Assets\\Editor\\URPWizard\\URPWizard.cs",
+              "ToolTip": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Starter Assets\\Editor\\URPWizard\\URPWizard.cs",
+              "RelativeToolTip": "Assets\\Starter Assets\\Editor\\URPWizard\\URPWizard.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAEwDEAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:45:15.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FirstPersonController.cs",
+              "DocumentMoniker": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Imports\\Standard Assets\\Characters\\FirstPersonCharacter\\Scripts\\FirstPersonController.cs",
+              "RelativeDocumentMoniker": "Assets\\Imports\\Standard Assets\\Characters\\FirstPersonCharacter\\Scripts\\FirstPersonController.cs",
+              "ToolTip": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Imports\\Standard Assets\\Characters\\FirstPersonCharacter\\Scripts\\FirstPersonController.cs",
+              "RelativeToolTip": "Assets\\Imports\\Standard Assets\\Characters\\FirstPersonCharacter\\Scripts\\FirstPersonController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwPIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:32:38.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RayCastShootComplete.cs",
+              "DocumentMoniker": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Imports\\Standard Assets\\Characters\\RayCastShootComplete.cs",
+              "RelativeDocumentMoniker": "Assets\\Imports\\Standard Assets\\Characters\\RayCastShootComplete.cs",
+              "ToolTip": "C:\\Users\\Nibi.exe\\UnityProjects\\ProjectFinalUnity\\Assets\\Imports\\Standard Assets\\Characters\\RayCastShootComplete.cs",
+              "RelativeToolTip": "Assets\\Imports\\Standard Assets\\Characters\\RayCastShootComplete.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAawCIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:32:09.68Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
